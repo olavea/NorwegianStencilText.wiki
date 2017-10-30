@@ -3,10 +3,10 @@ Stencil components are created by adding a new file with a .tsx extension, such 
 
 Here is an example of what a Stencil component looks like:
 
-`    import { Component, Prop } from '@stencil/core';`
+    `    import { Component, Prop } from '@stencil/core';`
 
-`    @Component({`
-  `    tag: 'my-first-component',`
+    `    @Component({` 
+      `    tag: 'my-first-component',`
   `    styleUrl: 'my-first-component.scss'`
 `    })`
 `    export class MyComponent {`
