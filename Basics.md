@@ -3,25 +3,25 @@ Stencil components are created by adding a new file with a .tsx extension, such 
 
 Here is an example of what a Stencil component looks like:
 
-`import { Component, Prop } from '@stencil/core';`
+`    import { Component, Prop } from '@stencil/core';`
 
-`@Component({`
-  `tag: 'my-first-component',`
-  `styleUrl: 'my-first-component.scss'`
-`})`
-`export class MyComponent {`
+`    @Component({`
+  `    tag: 'my-first-component',`
+  `    styleUrl: 'my-first-component.scss'`
+`    })`
+`    export class MyComponent {`
 
-  `// Indicate that name should be a public property on the component`
-  `@Prop() name: string;`
+  `    // Indicate that name should be a public property on the component`
+  `    @Prop() name: string;`
 
-  `render() {`
-    `return (`
-      `<p>`
-        `My name is {this.name}`
-      `</p>`
-    `);`
-  `}`
-`}`
+  `    render() {`
+    `    return (`
+      `    <p>`
+        `    My name is {this.name}`
+      `    </p>`
+    `    );`
+  `    }`
+`    }`
 Don't fully understand what's going on? Don't worry, we'll explain each pieces in detail later on.
 Once compiled, this component can be used in HTML just like any other tag.
 
